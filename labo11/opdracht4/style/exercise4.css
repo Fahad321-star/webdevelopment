@@ -1,0 +1,65 @@
+ .container{
+    background-color: cornflowerblue;
+     display: grid;
+     grid-template-columns:1fr 1fr 1fr 1fr 1fr;
+     grid-template-rows:1fr 1fr 1fr 1fr 1fr;
+
+}
+
+.container .block{
+    margin:20px;
+    padding:20px;
+    background-color: white;
+}
+
+.block.block1{
+
+ }
+.block.block2{
+    grid-area: 1/5/1/6;
+}
+.block.block3{
+    grid-area: 2/2/2/3;
+}
+.block.block4{
+    grid-area: 2/4/2/5;
+}
+.block.block5{
+    grid-area: 3/3/3/4;
+}
+.block.block6{
+    grid-area: 4/2/4/3;
+}
+.block.block7{
+    grid-area: 4/4/4/5;
+}
+.block.block8{
+    grid-area: 5/1/5/2;
+}
+.block.block9{
+    grid-area: 5/5/5/6;
+}
+@media screen and (max-width: 700px) {
+    .container {
+        grid-template-columns:auto auto auto;
+        grid-template-rows:auto auto auto;
+    }
+    .container .block{
+       grid-area: auto;
+    }
+
+    .block1,
+    .block2,
+    .block3,
+    .block4,
+    .block5,
+    .block6,
+    .block7,
+    .block8,
+    .block9 {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+
+
